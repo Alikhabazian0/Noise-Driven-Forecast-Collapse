@@ -467,3 +467,15 @@ The experiment framework, comparisons, and PE interventions are implemented by *
 4. **Nie, Y., Nguyen, N. H., Sinthong, P., & Kalagnanam, J. (2023).** A Time Series is Worth 64 Words: Long-term Forecasting with Transformers. *International Conference on Learning Representations*. [Paper](https://arxiv.org/abs/2211.14730).
 
 When using this repository in research, acknowledge the implementation and specify the commit and experiment configuration used. Cite the relevant foundational papers for the methods incorporated into your analysis.
+
+## Copyright and Usage Restrictions
+
+© 2026 Ali Khabazian. All rights reserved.
+
+This repository is publicly available solely for portfolio demonstration and evaluation purposes. Unauthorized use, reproduction, modification, redistribution, or incorporation of its copyrighted contents into academic, research, or commercial projects is prohibited.
+
+Prior written permission from the author is required for any such use. Attribution or citation alone does not constitute permission.
+
+For permission requests, please contact the author.
+
+See the [LICENSE](LICENSE) file for further details.
